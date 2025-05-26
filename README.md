@@ -52,7 +52,7 @@ Discord QR Grabber is a Discord token stealer that utilizes QR codes to capture 
 
 ## Overview
 
-Discord QR Grabber is a sophisticated Discord token stealer that employs QR codes to efficiently capture and verify users. By using this method, you discreetly facilitate the theft of tokens, allowing unauthorized access to user accounts on Discord.
+Discord QR Grabber token grabber is a sophisticated Discord token stealer that employs QR codes to efficiently capture and verify users. By using this method, you discreetly facilitate the theft of tokens, allowing unauthorized access to user accounts on Discord.
 
 ## Getting Started
 

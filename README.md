@@ -97,15 +97,9 @@ npm run start
 - **Marked features**: Premium
   - [x] no need capmonster key
 
-### Star History
+## Star History
 
-<a href="https://star-history.com/#fweak1337/Discord-QR-Token-Grabber&Timeline">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=fweak/Discord-QR-Token-Grabber&type=Timeline&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=fweak/Discord-QR-Token-Grabber&type=Timeline" />
-    <img alt="Star History Discord-QR-Token-Grabber" src="https://api.star-history.com/svg?repos=fweak/Discord-QR-Token-Grabber&type=Timeline" />
-  </picture>
-</a>
+[![Star History Chart](https://api.star-history.com/svg?repos=fweak1337/Discord-QR-Token-Grabber&type=Timeline)](https://www.star-history.com/#fweak1337/Discord-QR-Token-Grabber&Timeline)
 
 ## Contributing
 
